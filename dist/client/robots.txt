@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://2c5b6c06d4e80c3e3e532d264ac7af8f.conew.app/sitemap.xml
